@@ -9,10 +9,10 @@
       *Upon successfull login, website auto log the user in
       *Unsuccessful login result error and needs to retry.
 3. Demo User
-    *Unregistered and unauthroized user can access the page as a demo user through login and signup form.
-      *Upon clicking on demouser it log the user in as a normal user
+    * Unregistered and unauthroized user can access the page as a demo user through login and signup form.
+      * Upon clicking on demouser it log the user in as a normal user
 4. Logout 
-    *Logged in user, User can find the logout button upon clicking on their profile.
-      *Any page of the site, upon clicking logout, logs the user out.
+    * Logged in user, User can find the logout button upon clicking on their profile.
+      * Any page of the site, upon clicking logout, logs the user out.
 
 
