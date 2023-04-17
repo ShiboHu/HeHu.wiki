@@ -1,1 +1,1 @@
-![temu clone  (1)](https://user-images.githubusercontent.com/79328810/232629495-8d168561-f2c6-4c96-85d4-ad539cdf5aaf.png)
+![temu clone  (2)](https://user-images.githubusercontent.com/79328810/232629670-cdfbed41-1c6f-475f-906c-f14835ed0fa8.png)
