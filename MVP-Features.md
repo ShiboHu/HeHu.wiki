@@ -21,4 +21,9 @@
   * User can create new item
   * User can edit the items they created.
   * User can remove the items they created.
-
+* Bouns Feature
+  * AWS
+     * User icon and item images can upolad images files
+  * Search
+     * Logged in user can search for a seller or item
+  * User can follow another User or seller.
