@@ -19,7 +19,7 @@
   * A logged in user can create and submit a new item they want to sell.
   * A logged in user can update and delete they items they created.
 * Viewing Items
-  * A logged in user or logged out user can view all the items on the home page.
+  * A logged in user or logged out user can view all the items on the home page and single item page.
 * Create comments
   * User must be logged in and checkedout the item, in order for them to comment in the item page.
   * Each user is limited to only one comment per item.
